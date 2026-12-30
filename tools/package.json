@@ -1,0 +1,8 @@
+{
+  "name": "profile-art",
+  "private": true,
+  "dependencies": {
+    "@fontsource/handjet": "6.0.1",
+    "@fontsource/vt323": "6.0.1"
+  }
+}
